@@ -65,7 +65,8 @@
 
     // 6. sort Exercise
     // Sort the people alphabetically by last name
-    console.log(people.sort((a,b) => a.last - b.last));
+    let arr= people.map((item)=> (item.split(',')));
+    console.log(arr.sort((a,b) => a[1].localeCompare(b[1])));
 
   </script>
 </body>
